@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.6.3] - 2026-12-23
+
+### Fixed
+- `laior.distributions` works with PyTorch 2.16, which removed `torch.jit.script`: three helper functions are now plain PyTorch functions. Their values are the same and their gradients agree up to rounding
+- Packages that the comparison models and `laior.benchmarking` import are now listed, as the extras `baselines` (`geoopt`, `torch-geometric`) and `benchmarking` (`scanpy`, `scvi-tools`). `baselines` installs PyTorch 2.15 or older, because `geoopt` 0.5.1 and PyTorch Geometric 2.8.1 do not work with PyTorch 2.16 yet
+
 ## [0.6.2] - 2026-11-16
 
 ### Fixed

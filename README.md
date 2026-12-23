@@ -30,7 +30,13 @@ LAIOR is applicable to both scRNA-seq and scATAC-seq data without architectural 
 
 ```bash
 pip install laior
+# comparison models in laior.unified_models
+pip install "laior[baselines]"
+# scVI-based baselines in laior.benchmarking
+pip install "laior[benchmarking]"
 ```
+
+LAIOR itself works with PyTorch 2.16. The extra `baselines` installs PyTorch 2.15 or older: PyTorch 2.16 removed `torch.jit.script`, which `geoopt` 0.5.1 and PyTorch Geometric 2.8.1 still need.
 
 Or install from source:
 
