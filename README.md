@@ -9,7 +9,7 @@ PyTorch package for single-cell omics analysis with geometric regularization, op
 
 LAIOR (Lorentz Attentive Interpretable ODE Regularized VAE) is a PyTorch-based package for single-cell RNA-seq and ATAC-seq analysis on AnnData objects. It learns low-dimensional embeddings from **raw count matrices** using count-likelihood objectives (NB/ZINB/Poisson/ZIP) and supports Lorentz regularization, an information bottleneck, optional Neural ODE dynamics, and transformer-based encoders.
 
-LAIOR is applicable to both scRNA-seq and scATAC-seq data without architectural modification, but is trained independently on each dataset — it does not perform joint multi-omics integration or cross-modal prediction. Pseudotime prediction is fully self-supervised: no externally computed pseudotime labels are required.
+One architecture serves scRNA-seq and scATAC-seq data; each data set gets its own model. Pseudotime prediction is fully self-supervised and needs no pseudotime labels from elsewhere.
 
 ## Key Features
 
